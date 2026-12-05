@@ -1,0 +1,8 @@
+{
+  "name": " Faculty Appraisal \u0026 KPI Tracking System",
+  "description": "Comprehensive academic faculty performance appraisal, KRA/KPI tracking, multi-tier evaluation workflow, evidence management, and analytics reporting system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

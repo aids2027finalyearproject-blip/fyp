@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faculty Performance Evaluation and Appraisal System</title>
+    <meta name="description" content="Official Faculty Performance Evaluation and Appraisal System - Dr. D. Y. Patil College of Engineering, Akurdi." />
+    <meta property="og:title" content="Faculty Performance Evaluation and Appraisal System" />
+    <meta property="og:description" content="Official Faculty Performance Evaluation and Appraisal System - Dr. D. Y. Patil College of Engineering, Akurdi." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      html, body, #root {
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+      }
+      @media print {
+        html, body, #root, #root > div, main, .overflow-hidden, .overflow-y-auto {
+          height: auto !important;
+          overflow: visible !important;
+          max-height: none !important;
+          position: static !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-slate-100 text-slate-800 antialiased selection:bg-blue-600 selection:text-white h-full w-full overflow-hidden">
+    <div id="root" class="h-full w-full overflow-hidden"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
